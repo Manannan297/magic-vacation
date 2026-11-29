@@ -91,7 +91,7 @@ export default class ResultSealAnimation extends ResultAnimation {
           opacity: 0,
           translateY: 0,
         },
-        durations: [400, 2100],
+        durations: [400, 2400],
         finites: [true, false],
         delays: [200, 400],
         animationFunctions: [
@@ -109,7 +109,7 @@ export default class ResultSealAnimation extends ResultAnimation {
           scaleX: -1,
           opacity: 0,
         },
-        durations: [400, 2100],
+        durations: [400, 2400],
         finites: [true, false],
         delays: [400, 600],
         animationFunctions: [
@@ -161,7 +161,7 @@ export default class ResultSealAnimation extends ResultAnimation {
   }
 
   snowAnimationFunc(element, progress) {
-    element.transforms.translateY = 5 * Math.sin(easeInOutQuad(progress) * 3);
+    element.transforms.translateY = 5 * Math.sin(easeInOutQuad(progress) * 3.145);
     element.transforms.opacity = 1;
   }
 
@@ -182,6 +182,7 @@ export default class ResultSealAnimation extends ResultAnimation {
   }
 
   drawTrack(element) {
+    // TODO: изменить форму кривой
     this.ctx.save();
     this.ctx.globalCompositeOperation = `destination-over`;
     const centerX = element.position.centerX;

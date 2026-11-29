@@ -1627,12 +1627,6 @@
     <section class="screen screen--hidden screen--result" id="result3">
       <div class="screen__wrapper">
         <div class="result result--negative">
-          <div class="result__image">
-            <picture>
-              <source srcset="img/result3-mob.png 1x, img/result3-mob@2x.png 2x" media="(max-width: 768px) and (orientation: portrait)">
-              <img src="img/result3.png" srcset="img/result3@2x.png 2x" alt="">
-            </picture>
-          </div>
           <h2 class="result__title">
             <span class="visually-hidden">Не угадал!</span>
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 661 219" class="letters">
@@ -1668,6 +1662,9 @@
               </g>
             </svg>
           </h2>
+          <div class="result__image canvas-wrapper">
+            <canvas id="crocodile-scene"></canvas>
+          </div>
           <button class="result__button js-play" type="button">
             <p class="fade-in">не сдавайся!</p>
             <span>
